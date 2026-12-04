@@ -69,18 +69,12 @@ nav a:hover {
 
 /* HERO SECTION */
 
+
+/* HERO SECTION WITH SLIDESHOW */
+
 .hero {
-    background:
-        linear-gradient(
-            rgba(4, 60, 43, 0.55),
-            rgba(4, 60, 43, 0.55)
-        ),
-        url("../images/school-banner.webp");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
+    position: relative;
+    overflow: hidden;
     min-height: 550px;
     padding: 100px 20px;
 
@@ -91,6 +85,51 @@ nav a:hover {
 
     color: white;
     text-align: center;
+    background: #043c2b;
+}
+
+/* SLIDESHOW CONTAINER */
+
+.hero-slideshow {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+/* INDIVIDUAL PHOTOS */
+
+.hero-slide {
+    position: absolute;
+    inset: 0;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+}
+
+/* ACTIVE PHOTO */
+
+.hero-slide.active {
+    opacity: 1;
+}
+
+/* GREEN OVERLAY */
+
+.hero-slideshow::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(4, 60, 43, 0.55);
+}
+
+/* WELCOME TEXT */
+
+.hero-content {
+    position: relative;
+    z-index: 1;
 }
 
 .hero h1 {
@@ -104,6 +143,24 @@ nav a:hover {
     font-size: 20px;
     margin-bottom: 35px;
 }
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 85px 20px;
+        min-height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+}
+
 
 /* BUTTON */
 
