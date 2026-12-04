@@ -454,3 +454,38 @@ footer {
     color: #064b35;
     margin-bottom: 15px;
 }
+/* NEWS & EVENTS SECTION */
+
+.news {
+    padding: 80px 20px;
+    text-align: center;
+    background: white;
+}
+
+.news h2 {
+    color: #064b35;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.news-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.news-card {
+    background: #f8f8f8;
+    padding: 30px;
+    width: 280px;
+    border-radius: 10px;
+    border-bottom: 4px solid #d4af37;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.news-card h3 {
+    color: #064b35;
+    margin-bottom: 15px;
+}
