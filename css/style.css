@@ -1,90 +1,176 @@
 
-/* GENERAL SETTINGS */
+/* HIGH ACHIEVEMENT SCHOOL OF ZANZIBAR */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #ffffff;
-    color: #333333;
+    background: #ffffff;
+    color: #333;
+    line-height: 1.7;
 }
 
 /* HEADER */
+
 header {
-    background-color: #064b35;
+    background: #064b35;
     color: white;
-    padding: 25px 7%;
+    padding: 22px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 .logo {
-    font-size: 22px;
+    font-size: 23px;
     font-weight: bold;
     color: #d4af37;
+    letter-spacing: 1px;
 }
 
 .logo span {
     display: block;
     font-size: 12px;
     color: white;
+    letter-spacing: 2px;
 }
 
-/* NAVIGATION */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 20px;
     font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d4af37;
 }
 
 /* HERO SECTION */
+
 .hero {
-    background: linear-gradient(90deg, #064b35, #137653);
+    background: linear-gradient(
+        120deg,
+        #043c2b,
+        #137653
+    );
     color: white;
     text-align: center;
-    padding: 120px 20px;
+    padding: 130px 20px;
 }
 
 .hero h1 {
-    font-size: 42px;
-    margin-bottom: 20px;
+    font-size: 46px;
+    max-width: 850px;
+    margin: 0 auto 20px;
+    line-height: 1.3;
 }
 
 .hero p {
     font-size: 20px;
-    margin-bottom: 30px;
+    margin-bottom: 35px;
 }
 
 /* BUTTON */
+
 .btn {
-    background-color: #d4af37;
+    display: inline-block;
+    background: #d4af37;
     color: #064b35;
-    padding: 14px 28px;
+    padding: 14px 32px;
     text-decoration: none;
     font-weight: bold;
     border-radius: 5px;
+    transition: 0.3s;
 }
 
-/* WELCOME SECTION */
+.btn:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* CONTENT SECTIONS */
+
 .welcome {
-    padding: 70px 20px;
+    padding: 80px 10%;
     text-align: center;
 }
 
 .welcome h2 {
     color: #064b35;
+    font-size: 32px;
     margin-bottom: 20px;
 }
 
+.welcome p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 17px;
+    color: #555;
+}
+
 /* FOOTER */
+
 footer {
-    background-color: #064b35;
+    background: #043c2b;
     color: white;
     text-align: center;
-    padding: 25px;
+    padding: 30px 15px;
+    border-top: 4px solid #d4af37;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 85px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .welcome {
+        padding: 55px 20px;
+    }
+
+    .welcome h2 {
+        font-size: 27px;
+    }
 }
