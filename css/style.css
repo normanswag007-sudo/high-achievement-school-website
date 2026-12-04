@@ -64,12 +64,24 @@ nav a:hover {
 
 /* HERO SECTION */
 
+
 .hero {
-    background: linear-gradient(
-        120deg,
-        #043c2b,
-        #137653
-    );
+    background:
+        linear-gradient(
+            rgba(4, 60, 43, 0.78),
+            rgba(4, 60, 43, 0.78)
+        ),
+        url("../images/school-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 150px 20px;
+}
+
     color: white;
     text-align: center;
     padding: 130px 20px;
