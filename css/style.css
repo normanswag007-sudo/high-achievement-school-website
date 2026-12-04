@@ -415,3 +415,42 @@ footer {
         letter-spacing: 1px;
     }
 }
+/* TEACHERS SECTION */
+
+.teachers {
+    padding: 80px 20px;
+    text-align: center;
+    background: #f8f8f8;
+}
+
+.teachers h2 {
+    color: #064b35;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.teachers-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.teacher-card {
+    background: white;
+    padding: 30px;
+    width: 280px;
+    border-radius: 10px;
+    border-bottom: 4px solid #d4af37;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.teacher-card h3 {
+    color: #064b35;
+    margin-bottom: 15px;
+}
