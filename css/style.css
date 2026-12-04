@@ -1,7 +1,7 @@
 
 /* =========================================
    HIGH ACHIEVEMENT SCHOOL OF ZANZIBAR
-   Main Website Stylesheet
+   MAIN WEBSITE STYLESHEET
 ========================================= */
 
 /* GENERAL SETTINGS */
@@ -19,13 +19,11 @@ html {
 body {
     font-family: Arial, sans-serif;
     background: #ffffff;
-    color: #333;
+    color: #333333;
     line-height: 1.7;
 }
 
-/* =========================================
-   HEADER
-========================================= */
+/* HEADER */
 
 header {
     background: #064b35;
@@ -69,20 +67,18 @@ nav a:hover {
     color: #d4af37;
 }
 
-/* =========================================
-   HERO SECTION
-========================================= */
+/* HERO SECTION */
 
 .hero {
     background:
         linear-gradient(
-            rgba(4, 60, 43, 0.50),
-            rgba(4, 60, 43, 0.50)
+            rgba(4, 60, 43, 0.55),
+            rgba(4, 60, 43, 0.55)
         ),
-        url("/high-achievement-school-website/images/school-banner.webp");
+        url("../images/school-banner.webp");
 
     background-size: cover;
-    background-position: center top;
+    background-position: center;
     background-repeat: no-repeat;
 
     min-height: 550px;
@@ -109,9 +105,7 @@ nav a:hover {
     margin-bottom: 35px;
 }
 
-/* =========================================
-   BUTTON
-========================================= */
+/* BUTTON */
 
 .btn {
     display: inline-block;
@@ -125,13 +119,11 @@ nav a:hover {
 }
 
 .btn:hover {
-    background: #ffffff;
+    background: white;
     transform: translateY(-3px);
 }
 
-/* =========================================
-   WELCOME AND GENERAL CONTENT SECTIONS
-========================================= */
+/* WELCOME SECTION */
 
 .welcome {
     padding: 80px 10%;
@@ -148,12 +140,10 @@ nav a:hover {
     max-width: 750px;
     margin: auto;
     font-size: 17px;
-    color: #555;
+    color: #555555;
 }
 
-/* =========================================
-   ABOUT OUR SCHOOL
-========================================= */
+/* ABOUT OUR SCHOOL */
 
 .about {
     padding: 80px 8%;
@@ -170,14 +160,12 @@ nav a:hover {
 .about-intro {
     max-width: 850px;
     margin: 0 auto 35px;
-    color: #555;
+    color: #555555;
     font-size: 17px;
     line-height: 1.9;
 }
 
-/* =========================================
-   VISION, MISSION AND CORE VALUES CARDS
-========================================= */
+/* VISION, MISSION AND CORE VALUES */
 
 .about-content {
     display: grid;
@@ -207,7 +195,7 @@ nav a:hover {
     transition: 0.3s ease;
 }
 
-/* DARK GREEN TRANSPARENT OVERLAY */
+/* GREEN TRANSPARENT OVERLAY */
 
 .about-box::before {
     content: "";
@@ -222,7 +210,7 @@ nav a:hover {
     z-index: 1;
 }
 
-/* HOVER EFFECT */
+/* CARD HOVER EFFECT */
 
 .about-box:hover {
     transform: translateY(-8px);
@@ -237,17 +225,13 @@ nav a:hover {
     margin-bottom: 18px;
 }
 
-/* CARD PARAGRAPHS */
+/* CARD TEXT */
 
 .about-box p {
     color: #ffffff;
     font-size: 15px;
     line-height: 1.9;
 }
-
-/* =========================================
-   OUR SCHOOL PHOTOGRAPHS
-========================================= */
 
 /* VISION PHOTO */
 
@@ -270,9 +254,7 @@ nav a:hover {
     background-position: center;
 }
 
-/* =========================================
-   EDUCATIONAL COMMITMENT
-========================================= */
+/* EDUCATIONAL COMMITMENT */
 
 .commitment-title {
     color: #064b35;
@@ -281,9 +263,7 @@ nav a:hover {
     margin-bottom: 15px;
 }
 
-/* =========================================
-   SCHOOL MOTTO
-========================================= */
+/* SCHOOL MOTTO */
 
 .school-motto {
     display: inline-block;
@@ -296,9 +276,7 @@ nav a:hover {
     letter-spacing: 2px;
 }
 
-/* =========================================
-   FOOTER
-========================================= */
+/* FOOTER */
 
 footer {
     background: #043c2b;
@@ -308,13 +286,9 @@ footer {
     border-top: 4px solid #d4af37;
 }
 
-/* =========================================
-   MOBILE RESPONSIVENESS
-========================================= */
+/* MOBILE RESPONSIVENESS */
 
 @media (max-width: 768px) {
-
-    /* HEADER */
 
     header {
         flex-direction: column;
@@ -331,8 +305,6 @@ footer {
         font-size: 14px;
     }
 
-    /* HERO */
-
     .hero {
         padding: 85px 20px;
         min-height: 450px;
@@ -346,8 +318,6 @@ footer {
         font-size: 17px;
     }
 
-    /* GENERAL CONTENT */
-
     .welcome {
         padding: 55px 20px;
     }
@@ -356,8 +326,6 @@ footer {
         font-size: 27px;
     }
 
-    /* ABOUT */
-
     .about {
         padding: 55px 20px;
     }
@@ -365,8 +333,6 @@ footer {
     .about h2 {
         font-size: 28px;
     }
-
-    /* STACK CARDS ON MOBILE */
 
     .about-content {
         grid-template-columns: 1fr;
@@ -382,13 +348,9 @@ footer {
         font-size: 21px;
     }
 
-    /* COMMITMENT */
-
     .commitment-title {
         font-size: 23px;
     }
-
-    /* MOTTO */
 
     .school-motto {
         font-size: 18px;
@@ -396,4 +358,3 @@ footer {
         letter-spacing: 1px;
     }
 }
-
