@@ -213,6 +213,9 @@ footer {
 
 /* VISION, MISSION AND VALUES CARDS */
 
+
+/* VISION, MISSION AND CORE VALUES */
+
 .about-content {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -221,30 +224,76 @@ footer {
 }
 
 .about-box {
-    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+    min-height: 330px;
     padding: 35px 25px;
     border-radius: 12px;
     border-top: 5px solid #d4af37;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background-size: cover;
+    background-position: center;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
     transition: 0.3s ease;
 }
 
-.about-box:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.13);
+/* DARK GREEN TRANSPARENT OVERLAY */
+
+.about-box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(4, 60, 43, 0.75);
+    z-index: 0;
 }
 
+.about-box > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* HOVER EFFECT */
+
+.about-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* CARD HEADINGS */
+
 .about-box h3 {
-    color: #064b35;
-    font-size: 22px;
+    color: #d4af37;
+    font-size: 23px;
     margin-bottom: 18px;
 }
 
+/* CARD PARAGRAPHS */
+
 .about-box p {
-    color: #555;
+    color: #ffffff;
     font-size: 15px;
     line-height: 1.9;
 }
+
+/* OUR SCHOOL PHOTOGRAPHS */
+
+.about-box:nth-child(1) {
+    background-image: url("../images/vision.webp");
+}
+
+.about-box:nth-child(2) {
+    background-image: url("../images/mission.webp");
+}
+
+.about-box:nth-child(3) {
+    background-image: url("../images/core-values.webp");
+}
+
 
 /* EDUCATIONAL COMMITMENT */
 
