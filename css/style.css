@@ -188,3 +188,108 @@ footer {
         font-size: 27px;
     }
 }
+
+/* ABOUT OUR SCHOOL */
+
+.about {
+    padding: 80px 8%;
+    background: #f7f9f7;
+    text-align: center;
+}
+
+.about h2 {
+    color: #064b35;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.about-intro {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    color: #555;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* VISION, MISSION AND VALUES CARDS */
+
+.about-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 45px auto;
+}
+
+.about-box {
+    background: #ffffff;
+    padding: 35px 25px;
+    border-radius: 12px;
+    border-top: 5px solid #d4af37;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.about-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.13);
+}
+
+.about-box h3 {
+    color: #064b35;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.about-box p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* EDUCATIONAL COMMITMENT */
+
+.commitment-title {
+    color: #064b35;
+    font-size: 27px;
+    margin-top: 55px;
+    margin-bottom: 15px;
+}
+
+/* SCHOOL MOTTO */
+
+.school-motto {
+    display: inline-block;
+    background: #064b35;
+    color: #d4af37;
+    padding: 18px 35px;
+    margin-top: 35px;
+    border-radius: 8px;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+/* MOBILE ABOUT SECTION */
+
+@media (max-width: 768px) {
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        padding: 55px 20px;
+    }
+
+    .about h2 {
+        font-size: 28px;
+    }
+
+    .about-box {
+        padding: 28px 20px;
+    }
+
+    .school-motto {
+        font-size: 18px;
+        padding: 15px 20px;
+    }
+}
+
