@@ -68,18 +68,25 @@ nav a:hover {
 .hero {
     background:
         linear-gradient(
-            rgba(4, 60, 43, 0.65),
-            rgba(4, 60, 43, 0.65)
+            rgba(4, 60, 43, 0.50),
+            rgba(4, 60, 43, 0.50)
         ),
-       url("/high-achievement-school-website/images/school-banner.webp");
+        url("/high-achievement-school-website/images/school-banner.webp");
 
     background-size: cover;
-    background-position: center;
+    background-position: center 35%;
     background-repeat: no-repeat;
+
+    min-height: 550px;
+    padding: 100px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 
     color: white;
     text-align: center;
-    padding: 150px 20px;
 }
 
 .hero h1 {
