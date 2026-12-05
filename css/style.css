@@ -1330,3 +1330,41 @@ footer {
         height: 250px;
     }
 }
+/* TEACHERS SECTION */
+
+.teachers {
+    padding: 80px 7%;
+    background: #FFF1F0;
+    text-align: center;
+}
+
+.teachers h2 {
+    color: #8F3535;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.teachers .section-intro {
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.teachers-photo {
+    max-width: 950px;
+    margin: 0 auto 25px;
+}
+
+.teachers-photo img {
+    width: 100%;
+    max-height: 550px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    display: block;
+}
+
+.teachers h3 {
+    color: #8F3535;
+    font-size: 24px;
+    margin-top: 20px;
+}
