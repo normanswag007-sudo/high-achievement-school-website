@@ -1462,3 +1462,32 @@ footer {
         width: 100%;
     }
 }
+/* CONTACT TEXT VISIBILITY FIX */
+
+.contact {
+    color: #333333;
+}
+
+.contact-header h2 {
+    color: #8F3535;
+}
+
+.contact-header p {
+    color: #333333;
+}
+
+.contact-item h3 {
+    color: #8F3535;
+}
+
+.contact-item p {
+    color: #333333;
+}
+
+.school-map h3 {
+    color: #8F3535;
+}
+
+.school-map p {
+    color: #333333;
+}
