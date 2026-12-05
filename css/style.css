@@ -93,7 +93,7 @@ nav a:hover {
 
     color: white;
     text-align: center;
-    background: #043c2b;
+    background: #8F3535;
 }
 
 /* SLIDESHOW CONTAINER */
@@ -337,7 +337,7 @@ nav a:hover {
 /* FOOTER */
 
 footer {
-    background: #043c2b;
+    background: #8F3535;
     color: white;
     text-align: center;
     padding: 30px 15px;
@@ -625,7 +625,7 @@ footer {
 /* FOOTER SECTION */
 
 .footer {
-    background: #043c2b;
+    background: #8F3535;
     color: white;
     padding: 50px 20px 20px;
 }
