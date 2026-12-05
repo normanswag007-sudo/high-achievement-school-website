@@ -757,3 +757,133 @@ footer {
     }
 
 }
+
+/* =================================
+   ACADEMICS SECTION
+================================= */
+
+.academics {
+    padding: 80px 20px;
+    background: #f8f8f8;
+    text-align: center;
+}
+
+.academics-header {
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.academics h2 {
+    color: #064b35;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.academics-header p {
+    color: #555;
+    font-size: 17px;
+}
+
+/* ACADEMIC PROGRAMMES */
+
+.academic-programmes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 950px;
+    margin: 0 auto 60px;
+}
+
+.academic-item {
+    background: white;
+    padding: 35px;
+    border-bottom: 4px solid #d4af37;
+    border-radius: 8px;
+}
+
+.academic-item h3 {
+    color: #064b35;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.academic-item p {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* SUBJECTS */
+
+.academic-subjects {
+    background: #064b35;
+    color: white;
+    padding: 40px 20px;
+    margin-bottom: 60px;
+}
+
+.academic-subjects h2 {
+    color: #d4af37;
+}
+
+.academic-subjects p {
+    font-size: 17px;
+    line-height: 2;
+}
+
+/* EXTRA CURRICULAR */
+
+.extra-curricular {
+    margin-bottom: 60px;
+}
+
+.activities-list,
+.clubs-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 1000px;
+    margin: 30px auto 0;
+}
+
+.activities-list div,
+.clubs-list div {
+    background: white;
+    color: #064b35;
+    padding: 18px 25px;
+    border-bottom: 3px solid #d4af37;
+    font-weight: bold;
+    min-width: 180px;
+}
+
+/* SCHOOL CLUBS */
+
+.school-clubs {
+    background: white;
+    padding: 45px 20px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.school-clubs p {
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .academic-programmes {
+        grid-template-columns: 1fr;
+    }
+
+    .academics h2 {
+        font-size: 28px;
+    }
+
+    .activities-list div,
+    .clubs-list div {
+        width: 100%;
+    }
+}
