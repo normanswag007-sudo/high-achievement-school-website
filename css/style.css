@@ -123,7 +123,7 @@ nav a:hover {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(4, 60, 43, 0.55);
+    background: rgba(143, 53, 53, 0.55);
 }
 
 /* WELCOME TEXT */
