@@ -26,7 +26,7 @@ body {
 /* HEADER */
 
 header {
-    background: #064b35;
+    background: #B94A48;
     color: white;
     padding: 22px 7%;
     display: flex;
@@ -168,7 +168,7 @@ nav a:hover {
 .btn {
     display: inline-block;
     background: #d4af37;
-    color: #064b35;
+    color: #B94A48;
     padding: 14px 32px;
     text-decoration: none;
     font-weight: bold;
@@ -189,7 +189,7 @@ nav a:hover {
 }
 
 .welcome h2 {
-    color: #064b35;
+    color: #B94A48;
     font-size: 32px;
     margin-bottom: 20px;
 }
@@ -210,7 +210,7 @@ nav a:hover {
 }
 
 .about h2 {
-    color: #064b35;
+    color: #B94A48;
     font-size: 34px;
     margin-bottom: 15px;
 }
@@ -315,7 +315,7 @@ nav a:hover {
 /* EDUCATIONAL COMMITMENT */
 
 .commitment-title {
-    color: #064b35;
+    color: #B94A48;
     font-size: 27px;
     margin-top: 55px;
     margin-bottom: 15px;
@@ -325,7 +325,7 @@ nav a:hover {
 
 .school-motto {
     display: inline-block;
-    background: #064b35;
+    background: #B94A48;
     color: #d4af37;
     padding: 18px 35px;
     margin-top: 35px;
@@ -425,7 +425,7 @@ footer {
 }
 
 .teachers h2 {
-    color: #064b35;
+    color: #B94A48;
     font-size: 36px;
     margin-bottom: 15px;
 }
@@ -452,7 +452,7 @@ footer {
 }
 
 .teacher-card h3 {
-    color: #064b35;
+    color: #B94A48;
     margin-bottom: 15px;
 }
 /* NEWS & EVENTS SECTION */
@@ -464,7 +464,7 @@ footer {
 }
 
 .news h2 {
-    color: #064b35;
+    color: #B94A48;
     font-size: 36px;
     margin-bottom: 15px;
 }
@@ -487,7 +487,7 @@ footer {
 }
 
 .news-card h3 {
-    color: #064b35;
+    color: #B94A48;
     margin-bottom: 15px;
 }
 /* SCHOOL GALLERY */
@@ -499,7 +499,7 @@ footer {
 }
 
 .gallery h2 {
-    color: #064b35;
+    color: #B94A48;
     font-size: 36px;
     margin-bottom: 15px;
 }
@@ -559,7 +559,7 @@ footer {
 .contact {
     padding: 80px 20px;
     text-align: center;
-    background: #064b35;
+    background: #B94A48;
     color: white;
 }
 
@@ -592,12 +592,12 @@ footer {
 }
 
 .contact-item h3 {
-    color: #064b35;
+    color: #B94A48;
     margin-bottom: 12px;
 }
 
 .contact-item a {
-    color: #064b35;
+    color: #B94A48;
     text-decoration: none;
 }
 
@@ -611,7 +611,7 @@ footer {
 .contact-buttons .btn {
     display: inline-block;
     background: #d4af37;
-    color: #064b35;
+    color: #B94A48;
     padding: 14px 25px;
     border-radius: 5px;
     text-decoration: none;
@@ -774,7 +774,7 @@ footer {
 }
 
 .academics h2 {
-    color: #064b35;
+    color: #B94A48;
     font-size: 34px;
     margin-bottom: 15px;
 }
@@ -812,7 +812,7 @@ footer {
 }
 
 .academic-item h3 {
-    color: #064b35;
+    color: #B94A48;
     font-size: 23px;
     margin-bottom: 15px;
 }
@@ -826,7 +826,7 @@ footer {
 /* SUBJECTS */
 
 .academic-subjects {
-    background: #064b35;
+    background: #B94A48;
     color: white;
     padding: 40px 20px;
     margin-bottom: 60px;
@@ -860,7 +860,7 @@ footer {
 .activities-list div,
 .clubs-list div {
     background: white;
-    color: #064b35;
+    color: #B94A48;
     padding: 18px 25px;
     border-bottom: 3px solid #d4af37;
     font-weight: bold;
@@ -927,7 +927,7 @@ footer {
 }
 
 .activity-item h3 {
-    color: #064b35;
+    color: #B94A48;
     font-size: 18px;
     padding: 18px 10px;
 }
