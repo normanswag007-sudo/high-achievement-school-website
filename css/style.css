@@ -104,26 +104,19 @@ nav a:hover {
     z-index: 0;
 }
 
-/* INDIVIDUAL PHOTOS */
-
 .hero-slide {
     position: absolute;
     inset: 0;
-
-    background-size: contain;
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     opacity: 0;
     transition: opacity 1.5s ease-in-out;
 }
 
-/* ACTIVE PHOTO */
-
 .hero-slide.active {
     opacity: 1;
 }
-
 /* GREEN OVERLAY */
 
 .hero-slideshow::after {
