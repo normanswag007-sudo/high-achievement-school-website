@@ -1090,3 +1090,149 @@ footer {
     max-width: 900px;
     margin: auto;
 }
+
+/* PREMIUM ADMISSIONS DESIGN */
+
+.admissions {
+    padding: 85px 7%;
+    background: #FFF1F0;
+    text-align: center;
+}
+
+.admissions-header {
+    max-width: 800px;
+    margin: 0 auto 45px;
+}
+
+.admissions-header h2 {
+    color: #8F3535;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.admissions-header h2::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 4px;
+    background: #d4af37;
+    margin: 15px auto;
+    border-radius: 5px;
+}
+
+.admissions-header h3 {
+    color: #B94A48;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.admissions-header p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.admission-levels {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 950px;
+    margin: 40px auto;
+}
+
+.admission-item {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    border-bottom: 5px solid #d4af37;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+    transition: transform 0.3s ease;
+}
+
+.admission-item:hover {
+    transform: translateY(-6px);
+}
+
+.admission-item h3 {
+    color: #8F3535;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.admission-item p {
+    color: #555;
+    font-size: 17px;
+}
+
+.admission-requirements {
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.admission-requirements h3 {
+    color: #8F3535;
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.admission-requirements ul {
+    padding-left: 25px;
+}
+
+.admission-requirements li {
+    margin-bottom: 13px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.admission-contact {
+    max-width: 900px;
+    margin: 45px auto 0;
+    padding: 35px 20px;
+    background: #8F3535;
+    border-radius: 12px;
+    color: white;
+}
+
+.admission-contact p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.admission-contact .btn {
+    margin: 8px;
+    background: #d4af37;
+    color: #333;
+    border-color: #d4af37;
+}
+
+.admission-contact .btn:hover {
+    background: white;
+    border-color: white;
+    color: #8F3535;
+}
+
+@media (max-width: 600px) {
+    .admissions {
+        padding: 60px 18px;
+    }
+
+    .admission-levels {
+        grid-template-columns: 1fr;
+    }
+
+    .admission-requirements {
+        padding: 25px 20px;
+    }
+
+    .admission-contact .btn {
+        display: block;
+        margin: 12px auto;
+        max-width: 320px;
+    }
+}
