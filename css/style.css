@@ -1073,3 +1073,20 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+/* COMMITMENT CLOSING MESSAGE */
+
+.commitment-message {
+    margin-top: 30px;
+    padding: 25px;
+    background: #8F3535;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.commitment-message p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: auto;
+}
