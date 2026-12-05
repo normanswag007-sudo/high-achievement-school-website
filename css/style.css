@@ -657,3 +657,79 @@ footer {
     font-size: 14px;
 }
 
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 70px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .about h2,
+    .teachers h2,
+    .news h2,
+    .gallery h2,
+    .contact h2 {
+        font-size: 28px;
+    }
+
+    .about-content,
+    .teachers-container,
+    .news-container,
+    .gallery-container,
+    .contact-info {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-box,
+    .teacher-card,
+    .news-card,
+    .gallery-item,
+    .contact-item {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .gallery-item {
+        height: 230px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .footer-links {
+        align-items: center;
+    }
+
+}
