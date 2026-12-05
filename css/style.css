@@ -529,3 +529,71 @@ footer {
 .gallery-item img:hover {
     transform: scale(1.08);
 }
+
+/* CONTACT SECTION */
+
+.contact {
+    padding: 80px 20px;
+    text-align: center;
+    background: #064b35;
+    color: white;
+}
+
+.contact h2 {
+    font-size: 36px;
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.contact-intro {
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.contact-item {
+    background: white;
+    color: #333;
+    width: 260px;
+    padding: 25px;
+    border-radius: 10px;
+    border-bottom: 4px solid #d4af37;
+}
+
+.contact-item h3 {
+    color: #064b35;
+    margin-bottom: 12px;
+}
+
+.contact-item a {
+    color: #064b35;
+    text-decoration: none;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.contact-buttons .btn {
+    display: inline-block;
+    background: #d4af37;
+    color: #064b35;
+    padding: 14px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-buttons .btn:hover {
+    background: white;
+}
