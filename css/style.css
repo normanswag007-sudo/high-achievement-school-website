@@ -794,11 +794,21 @@ footer {
     margin: 0 auto 60px;
 }
 
+
 .academic-item {
     background: white;
     padding: 35px;
     border-bottom: 4px solid #d4af37;
     border-radius: 8px;
+}
+
+.academic-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    display: block;
 }
 
 .academic-item h3 {
@@ -811,6 +821,7 @@ footer {
     color: #555;
     margin-bottom: 10px;
 }
+
 
 /* SUBJECTS */
 
